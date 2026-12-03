@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mouksh Foundation seedling mark">
+  <!-- Sun / hope -->
+  <circle cx="45.5" cy="17" r="7.5" fill="#efa417"/>
+  <!-- Ground / cupped support -->
+  <path d="M14 50 C 22 58, 42 58, 50 50" fill="none" stroke="#1e4634" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Stem -->
+  <path d="M32 52 L32 27" fill="none" stroke="#1e4634" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Left leaf -->
+  <path d="M32 41 C 21 41, 16.5 34, 18.5 25.5 C 27.5 27, 32 32.5, 32 41 Z" fill="#3e7b52"/>
+  <!-- Right leaf -->
+  <path d="M32 37 C 42.5 37, 47 30.5, 45.5 22.5 C 37 24, 32 28.5, 32 37 Z" fill="#1e4634"/>
+</svg>
