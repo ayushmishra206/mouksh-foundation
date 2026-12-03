@@ -63,7 +63,9 @@ python3 -m http.server 8787 --directory .
 
 - **Donation details** — bank account name/number/IFSC, UPI ID, and whether 80G /
   12A tax exemption applies (placeholders are flagged on `get-involved.html`).
-- **Real photographs** (see above).
+- **Environment photos** — the Drive folder had none, so the Environment program
+  card and the contact map use styled placeholders; add plantation/clean-up photos
+  when available (drop them in `assets/img/gallery/` and swap the placeholder divs).
 - **Confirm the registration details** shown in the footer before publishing.
 - The **contact form** is front-end only — wire it to an email service (Formspree,
   Google Forms, Netlify Forms, etc.) or a backend when ready.
