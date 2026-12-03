@@ -64,9 +64,6 @@ python3 -m http.server 8787 --directory .
 - **Donation details** — bank account name/number/IFSC, UPI ID, and whether 80G /
   12A tax exemption applies (placeholders are flagged on `get-involved.html`).
 - **Real photographs** (see above).
-- **Confirm the legal line** — the site currently states "public charitable trust,
-  est. 2005, Reg. No. 48624" per instruction. Note: the original registration
-  certificate reads "Society under the Societies Registration Act, 1860 (2004)".
-  Confirm which is correct before publishing.
+- **Confirm the registration details** shown in the footer before publishing.
 - The **contact form** is front-end only — wire it to an email service (Formspree,
   Google Forms, Netlify Forms, etc.) or a backend when ready.
